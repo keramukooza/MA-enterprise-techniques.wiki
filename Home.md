@@ -1,7 +1,7 @@
 <table>
 <thead>
 <tr>
-<th colspan="2">MITRE ATT&CK Framework: Enterprise Techniques</th>
+<th colspan="2">MITRE ATT&CK: Enterprise Techniques</th>
 </tr>
 </thead>
 <tbody>
@@ -413,7 +413,7 @@ T1220 <br>
 <span title="Property list (plist) files contain data that macOS uses for configuration of applications and services. Attackers could modify these files to point to their own malicious code while bypassing whitelist procedures or to maintain persistence within a system.">Plist Modification</span><br>
 <span title="Port knocking is a method used to hide open ports from being accessible.">Port Knocking</span><br>
 <span title="Port monitors can be set through the API to call DLL’s to be loaded at the startup of a system.">Port Monitors</span><br>
-<span title="Powershell uses a command-line interface/scripting environment within Windows operating system which attackers can “live off the land” by discovering data and executing malicious code, connect to remote systems or use offensive testing tools (such as powersploit)">PowerShell</span><br>
+<span title="Powershell uses a command-line interface/scripting environment within Windows operating system which attackers can 'live off the land' by discovering data and executing malicious code, connect to remote systems or use offensive testing tools (such as powersploit)">PowerShell</span><br>
 <span title="Private cryptographic keys/certificates are used for encryption/decryption purposes for authentication and digital signatures. Attackers could get private keys from infiltrated systems and gain access to collect files.">Private Keys</span><br>
 <span title="Attackers could get information about processes running on a system which could be used to get understanding of software used on systems within a network.">Process Discovery</span><br>
 <span title="Implemented in four steps (creating a transaction, loading executable, undoing changes from the system and creating process from the infected section of memory) process doppelganging a file-less version of process injection, enabled to ensure data integrity.">Process Doppelgänging</span><br>
