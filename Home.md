@@ -1,13 +1,13 @@
 <table>
-    <thead>
-        <tr>
-            <th colspan="2">Mitre Att&ck Framework: Enterprise: Techniques</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>
-ID <br>
+<thead>
+<tr>
+<th colspan="2">MITRE ATT&CK Framework: Enterprise Techniques</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<b>ID</b> <br>
 T1156 <br>
 T1134 <br>
 T1015 <br>
@@ -253,7 +253,7 @@ T1028 <br>
 T1004 <br>
 T1220 <br>
 </td>
-            <td>
+<td>
 <b>Name</b> <br>
 <span title=".bash_profile and .bashrc are shell scripts that contain shell commands. Attackers may abuse these shell scripts by inserting malicious commands that can be used to execute alternatives binaries, in order to gain persistence.">.bash_profile and .bashrc</span><br>
 <span title="Access tokens can be manipulated so that the system believes that another person, not the current user, is running a process, which would also inherit that person's security context from the manipulated access token.">Access Token Manipulation</span><br>
@@ -327,7 +327,7 @@ T1220 <br>
 <span title="macOS use a method that looks for required dynamic libraries (dylib) to load into a program based on search paths. Attackers may use ambiguous paths to plant dylibs for privilege escalation.">Dylib Hijacking</span><br>
 <span title="Windows Dynamic Data Exchange (DDE) is a client-server protocol for inter-process communication (IPC) between applications which allows applications to automatically exchange transactions of strings, data links, hot data links, and requests for execution of commands. Attackers could use this to execute malicious commands.">Dynamic Data Exchange</span><br>
 <span title="Attackers can target email accounts to college sensitive (such as credit, personally identifiable etc.) information about a user.">Email Collection</span><br>
-<span title=“Attackers can perform Endpoint Denial of Service (DoS) attacks to block the availability of services (such as websites, email services, DNS, and web-based applications) to users by exploiting the system to cause a persistent crash condition. ”>Endpoint Denial of Service</span><br>
+<span title="Attackers can perform Endpoint Denial of Service (DoS) attacks to block the availability of services (such as websites, email services, DNS, and web-based applications) to users by exploiting the system to cause a persistent crash condition.">Endpoint Denial of Service</span><br>
 <span title="Execution guardrails limit execution/actions based on an attackers environment and expectations for a target and ensure a payload executes only to the intended target to avoid any potential collateral damage.">Execution Guardrails</span><br>
 <span title="Attackers may use tools that utilize Windows application programming interface (API) to run binaries which could allow programs/scripts to start other processes.">Execution through API</span><br>
 <span title="Windows module loader can be used to load DLLs from local paths and network paths. Attackers can use this as a way to execute malicious code on a system.">Execution through Module Load</span><br>
@@ -498,10 +498,10 @@ Service Execution <br>
 <span title="Administrators are privy to hidden network shares within Windows which allow for remote file copy and other functions. Attackers could potentially use the administrative capabilities to gain access to systems using remote procedure calls and be able to transfer and/or access files.">Windows Admin Shares</span><br>
 <span title="Windows Management Instrumentation (VMI) is used to install executable event filters, providers, consumers, and bindings once a predefined event occurs. An attacker could use this to execute malicious code.">Windows Management Instrumentation</span><br>
 <span title="Windows Management Instrumentation (VMI) is used to install executable event filters, providers, consumers, and bindings once a predefined event occurs. An attacker could use this to evade detection of using malicious code by using scripts.">Windows Management Instrumentation Event Subscription</span><br>
-<span title="Windows Remote Management (WinRM) is a service that allows users to remotely interact with a system. The command "winrm" could potentially be used by attackers to deliver payloads to systems, remotely.">Windows Remote Management</span><br>
+<span title="Windows Remote Management (WinRM) is a service that allows users to remotely interact with a system. The command 'winrm' could potentially be used by attackers to deliver payloads to systems, remotely.">Windows Remote Management</span><br>
 <span title="Winlogon.exe is a part of the dynamic link library used to access Windows programs responsible for logging on/off and the secure attention sequence (SAS), commonly known as Ctrl-Alt-Delete. Registry keys within Windows Registry entries are used to help different functions within Winlogon, which can be potentially modified by an attacker to execute malicious files.">Winlogon Helper DLL</span><br>
 <span title="Extensible Stylesheet Language (XSL) is used for illustrating the processing of XML (extensible markup language) data. In order to support complex operations, it supports a standard for embedded scripting in different programming languages. This function can be abused by running potentially malicious files that seem safe in nature to any built-in defense of the user’s system.">XSL Script Processing</span><br>
 </td>
-        </tr>
-    </tbody>
+</tr>
+</tbody>
 </table>
