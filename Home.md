@@ -7,7 +7,7 @@
 <tbody>
 <tr>
 <td>
-<b>ID</b> <br>
+<b>ID</b><br>
 T1156 <br>
 T1134 <br>
 T1015 <br>
@@ -262,7 +262,6 @@ T1220 <br>
 <span title="After as attacker has gained access to a system or domain with sufficient permissions, he can utilize that to manipulate account credentials, permissions, account settings, or adding or changing permissions groups or modifying how authentication is performed.">Account Manipulation</span><br>
 <span title="Dynamic-link libraries (DLLs) that are located in the AppCertDLLs Registry key and loaded into every process that calls the application programming interface (API) functions. These can be abused by an attacker to obtain persistence and privilege escalation by causing a malicious DLL to be loaded and run in the context of separate processes on the computer.">AppCert DLLs</span><br>
 <span title="Dynamic-link libraries (DLLs) that are specified in the AppInit_DLLs value in the Registry keys are loaded by user32.dll into every process that loads user32.dll. Attackers can abuse these values to obtain persistence and privilege escalation.">AppInit DLLs</span><br>
-
 <span title="macOS send AppleEvent messages for interprocess communications (IPC) which can be scripted for local/remote IPC. Attackers can use these to interact with open SSH connections, present users with fake dialog boxes, or move to remote machines.">AppleScript</span><br>
 <span title="If an attacker gains access to certain credentials, such as a local, domain or administrative account, they can deploy malicious software to a system network by utilizing application deployment systems used by the enterprise administrators.">Application Deployment Software</span><br>
 <span title="The Microsoft Windows Application Compatibility Infrastructure/Framework allows backward compatibility of software as the operating system codebase changes over time.">Application Shimming</span><br>
