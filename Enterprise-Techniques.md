@@ -70,7 +70,7 @@
 <a href="https://attack.mitre.org/techniques/T1488/">T1488</a><br>
 <a href="https://attack.mitre.org/techniques/T1487/">T1487</a><br>
 <a href="https://attack.mitre.org/techniques/T1175/">T1175</a><br>
-<a href="https://attack.mitre.org/techniques/T1038/"T1038</a><br>
+<a href="https://attack.mitre.org/techniques/T1038/">T1038</a><br>
 <a href="https://attack.mitre.org/techniques/T1073/">T1073</a><br>
 <a href="https://attack.mitre.org/techniques/T1172/">T1172</a><br>
 <a href="https://attack.mitre.org/techniques/T1483/">T1483</a><br>
